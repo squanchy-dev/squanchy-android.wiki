@@ -57,7 +57,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
             "personal_url": "http://rick.sanch.ez",        // Optional, assume none
             "bio": "The speaker's bio. Some HTML allowed.",
             "twitter_username": "@squanchy",        // Optional, assume none
-            "photo_url": "gs://conf-app-id.appspot.com/speakers/123_Rick_Sanchez.jpg"        // Firebase storage URL
+            "photo_url": "gs://conf-app-id.appspot.com/speakers/123_Rick_Sanchez.jpg"        // Optional, assume none
         }
     ],
     "venue": {
