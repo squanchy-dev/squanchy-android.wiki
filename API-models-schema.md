@@ -59,23 +59,23 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
   "speakers": {
     "speakers": [
       {
-          "id": "123",
-          "name": "Rick Sanchez",
-          "company_name": "Gazorpazorp",        // Optional, assume none
-          "company_url": "http://gazorpazo.rp",        // Optional, assume none
-          "personal_url": "http://rick.sanch.ez",        // Optional, assume none
-          "bio": "The speaker's bio. Some HTML allowed.",
-          "twitter_username": "@squanchy",        // Optional, assume none
-          "photo_url": "gs://conf-app-id.appspot.com/speakers/123_Rick_Sanchez.jpg"        // Optional, assume none
+        "id": "123",
+        "name": "Rick Sanchez",
+        "company_name": "Gazorpazorp",        // Optional, assume none
+        "company_url": "http://gazorpazo.rp",        // Optional, assume none
+        "personal_url": "http://rick.sanch.ez",        // Optional, assume none
+        "bio": "The speaker's bio. Some HTML allowed.",
+        "twitter_username": "@squanchy",        // Optional, assume none
+        "photo_url": "gs://conf-app-id.appspot.com/speakers/123_Rick_Sanchez.jpg"        // Optional, assume none
       }
     ]
   },
   "venue": {
-      "name": "Centro congressi Rincotto",
-      "address": "123 stocazzo rd, Trollino, Italy",
-      "lat": 45.9680213,
-      "lon": 12.9463144,
-      "description": "Whatever you might want to say. Accepts some HTML"
+    "name": "Centro congressi Rincotto",
+    "address": "123 stocazzo rd, Trollino, Italy",
+    "lat": 45.9680213,
+    "lon": 12.9463144,
+    "description": "Whatever you might want to say. Accepts some HTML"
   }
 }
 ```
