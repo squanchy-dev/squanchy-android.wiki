@@ -8,8 +8,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
         "id": "0",
         "name": "This is the event title",
         "type": "[registration|talk|keynote|coffee_break|lunch|social|other]",        // Optional (assume other)
-        "short_description": "This is the event short description, such as the abstract. Some HTML allowed.",
-        "description": "A longer description. Some HTML allowed.",        // Optional, assume none
+        "description": "A longer description. Some HTML allowed.",
         "start_time": 1234567890,
         "end_time": 1234567891,
         "day_id": "1",
