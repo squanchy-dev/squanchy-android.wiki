@@ -74,6 +74,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
     "address": "123 stocazzo rd, Trollino, Italy",
     "lat": 45.9680213,
     "lon": 12.9463144,
+    "map_url": "http://squanchy.net/venue/map",
     "description": "Whatever you might want to say. Accepts some HTML"
   }
 }
