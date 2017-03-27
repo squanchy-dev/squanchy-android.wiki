@@ -75,7 +75,8 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
     "lat": 45.9680213,
     "lon": 12.9463144,
     "map_url": "http://squanchy.net/venue/map",
-    "description": "Whatever you might want to say. Accepts some HTML"
+    "description": "Whatever you might want to say. Accepts some HTML",
+    "timezone": "Europe/Rome"       // Must be in a format that can be parsed by JodaTime
   }
 }
 ```
