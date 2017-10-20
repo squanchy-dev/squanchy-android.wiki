@@ -13,7 +13,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema.
         "name": "This is the event title",
         "type": "[registration|talk|keynote|coffee_break|lunch|social|other]",        // Optional (assume other)
         "description": "A longer description. Some HTML allowed.",                    // Optional (assume none)
-        "start_time": 1234567890,
+        "start_time": 1234567890, // epoch millis
         "end_time": 1234567891,
         "day_id": "1",
         "track_id": "0",        // Optional, assume no track
@@ -35,7 +35,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema.
       {
         "id": "1",
         "position": 0, 
-        "date": "07-04-2017"
+        "date": "2017-04-20" // ISO-8601
       }
     ]
   },
