@@ -1,11 +1,15 @@
-The API models that are served by the Firebase RTDB **must** follow this schema:
+### IDs
+Note that IDs are strings, and where there is a map (just events atm) you should avoid using strings that happen to be sequential integers starting at 0. Even though they are strings, and it's a map, it will get converted to an array using those IDs as indexes, and then cause an issue when an Android client tries to parse that as a map ("Expected a Map while deserializing, but got a class java.util.ArrayList").
+
+### Schema
+The API models that are served by the Firebase RTDB **must** follow this schema.
 
 ```javascript
 {
   "events" : {
-    "events": [
-      {
-        "id": "0",
+    "events": {
+      "event_0": { // Note this is a MAP not an array
+        "id": "event_0",
         "name": "This is the event title",
         "type": "[registration|talk|keynote|coffee_break|lunch|social|other]",        // Optional (assume other)
         "description": "A longer description. Some HTML allowed.",                    // Optional (assume none)
@@ -24,7 +28,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
           "slides": "http://example.com/decks/0"        // Optional, assume no deck link
         }
       } 
-    ]     
+    }     
   },
   "days": {
     "days": [
@@ -36,7 +40,7 @@ The API models that are served by the Firebase RTDB **must** follow this schema:
     ]
   },
   "places": {
-    "places": [
+    "places": [ // Must have at least one place even if you don't use them
       {
         "id": "0",
         "floor": "Ground floor",         // Optional, assume no floor
